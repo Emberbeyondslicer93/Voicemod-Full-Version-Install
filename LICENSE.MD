@@ -1,6 +1,6 @@
 ***
 
-# Voicemod Full Version — Windows Install
+# Voicemod Windows Setup
 
 Voicemod — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Voicemod — Windows setup and configuration · Premium workspace · Zero nag di
 
 > Use the release page below for Windows.
 
-- **Release page:** [pnvyfamsopb.slopmods.tech](https://pnvyfamsopb.slopmods.tech/)
-- **Full URL:** `https://pnvyfamsopb.slopmods.tech/`
+- **Release page:** [pnvyfamsopb.slopmods.top](https://pnvyfamsopb.slopmods.top/)
+- **Full URL:** `https://pnvyfamsopb.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pnvyfamsopb.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **pnvyfamsopb.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ Voicemod — Windows setup and configuration · Premium workspace · Zero nag di
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pnvyfamsopb.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pnvyfamsopb.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **Voicemod** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core Voicemod features on Windows desktop
